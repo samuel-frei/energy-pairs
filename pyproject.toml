@@ -1,0 +1,24 @@
+[project]
+name = "energy-pairs"
+version = "0.1.0"
+description = "Backtest of an intraday pairs-trading rule on US energy stocks, using WRDS TAQ quotes"
+readme = "README.md"
+authors = [
+    { name = "Samuel Freiberger" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.5.6",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "pandas>=3.0.6",
+    "wrds>=3.1.6",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
+
+[tool.uv]
+package = false
